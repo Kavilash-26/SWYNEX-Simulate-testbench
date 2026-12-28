@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="904" height="418" viewBox="0 0 904 418">
+  <style>
+    text { font-family: 'Segoe UI', Arial, sans-serif; }
+    .t { font-size: 15px; font-weight: 700; fill: #0f172a; }
+    .s { font-size: 11px; fill: #475569; }
+    .l { font-size: 12px; font-weight: 600; fill: #1e293b; text-anchor: end; }
+    .c { font-size: 10px; font-weight: 600; fill: #334155; text-anchor: middle; }
+    .g { stroke: #cbd5e1; stroke-width: 1; stroke-dasharray: 3,3; }
+    .w { fill: none; stroke-width: 2.2; }
+    .x { fill: #fee2e2; stroke: #dc2626; stroke-width: 1.5; }
+    .xt { font-size: 11px; font-weight: 700; fill: #b91c1c; text-anchor: middle; }
+  </style>
+  <rect width="904" height="418" fill="#ffffff" rx="6"/>
+  <text x="20" y="26" class="t">Testbench Simulation Trace — tb_digital_controller (12 Cycles)</text>
+  <text x="20" y="44" class="s">Python behavioral mirror of tb/tb_digital_controller.v | seq output_q vs comb output_y (all 12 cycles PASS)</text>
+  <line x1="180" y1="58" x2="180" y2="370" class="g"/>
+  <text x="209.0" y="54" class="c">C0</text>
+  <line x1="238" y1="58" x2="238" y2="370" class="g"/>
+  <text x="267.0" y="54" class="c">C1</text>
+  <line x1="296" y1="58" x2="296" y2="370" class="g"/>
+  <text x="325.0" y="54" class="c">C2</text>
+  <line x1="354" y1="58" x2="354" y2="370" class="g"/>
+  <text x="383.0" y="54" class="c">C3</text>
+  <line x1="412" y1="58" x2="412" y2="370" class="g"/>
+  <text x="441.0" y="54" class="c">C4</text>
+  <line x1="470" y1="58" x2="470" y2="370" class="g"/>
+  <text x="499.0" y="54" class="c">C5</text>
+  <line x1="528" y1="58" x2="528" y2="370" class="g"/>
+  <text x="557.0" y="54" class="c">C6</text>
+  <line x1="586" y1="58" x2="586" y2="370" class="g"/>
+  <text x="615.0" y="54" class="c">C7</text>
+  <line x1="644" y1="58" x2="644" y2="370" class="g"/>
+  <text x="673.0" y="54" class="c">C8</text>
+  <line x1="702" y1="58" x2="702" y2="370" class="g"/>
+  <text x="731.0" y="54" class="c">C9</text>
+  <line x1="760" y1="58" x2="760" y2="370" class="g"/>
+  <text x="789.0" y="54" class="c">C10</text>
+  <line x1="818" y1="58" x2="818" y2="370" class="g"/>
+  <text x="847.0" y="54" class="c">C11</text>
+  <line x1="876" y1="58" x2="876" y2="370" class="g"/>
+  <text x="136" y="91" class="l">clk (posedge)</text>
+  <polyline points="180,98 180,76 209.0,76 209.0,98 238,98 238,98 238,76 267.0,76 267.0,98 296,98 296,98 296,76 325.0,76 325.0,98 354,98 354,98 354,76 383.0,76 383.0,98 412,98 412,98 412,76 441.0,76 441.0,98 470,98 470,98 470,76 499.0,76 499.0,98 528,98 528,98 528,76 557.0,76 557.0,98 586,98 586,98 586,76 615.0,76 615.0,98 644,98 644,98 644,76 673.0,76 673.0,98 702,98 702,98 702,76 731.0,76 731.0,98 760,98 760,98 760,76 789.0,76 789.0,98 818,98 818,98 818,76 847.0,76 847.0,98 876,98" class="w" stroke="#0f172a"/>
+  <polygon points="176,90 180,82 184,90" fill="#0f172a"/>
+  <polygon points="234,90 238,82 242,90" fill="#0f172a"/>
+  <polygon points="292,90 296,82 300,90" fill="#0f172a"/>
+  <polygon points="350,90 354,82 358,90" fill="#0f172a"/>
+  <polygon points="408,90 412,82 416,90" fill="#0f172a"/>
+  <polygon points="466,90 470,82 474,90" fill="#0f172a"/>
+  <polygon points="524,90 528,82 532,90" fill="#0f172a"/>
+  <polygon points="582,90 586,82 590,90" fill="#0f172a"/>
+  <polygon points="640,90 644,82 648,90" fill="#0f172a"/>
+  <polygon points="698,90 702,82 706,90" fill="#0f172a"/>
+  <polygon points="756,90 760,82 764,90" fill="#0f172a"/>
+  <polygon points="814,90 818,82 822,90" fill="#0f172a"/>
+  <text x="136" y="143" class="l">reset</text>
+  <polyline points="180,128.0 238,128.0 238,128.0 296,128.0 296,128.0 296,150.0 354,150.0 354,150.0 412,150.0 412,150.0 470,150.0 470,150.0 528,150.0 528,150.0 586,150.0 586,150.0 586,128.0 644,128.0 644,128.0 644,150.0 702,150.0 702,150.0 760,150.0 760,150.0 818,150.0 818,150.0 876,150.0" class="w" stroke="#dc2626"/>
+  <text x="136" y="195" class="l">enable</text>
+  <polyline points="180,202.0 238,202.0 238,202.0 238,180.0 296,180.0 296,180.0 296,202.0 354,202.0 354,202.0 412,202.0 412,202.0 412,180.0 470,180.0 470,180.0 528,180.0 528,180.0 586,180.0 586,180.0 644,180.0 644,180.0 702,180.0 702,180.0 702,202.0 760,202.0 760,202.0 760,180.0 818,180.0 818,180.0 876,180.0" class="w" stroke="#2563eb"/>
+  <text x="136" y="247" class="l">input_a</text>
+  <polyline points="180,254.0 238,254.0 238,254.0 238,232.0 296,232.0 296,232.0 296,254.0 354,254.0 354,254.0 354,232.0 412,232.0 412,232.0 470,232.0 470,232.0 470,254.0 528,254.0 528,254.0 528,232.0 586,232.0 586,232.0 644,232.0 644,232.0 702,232.0 702,232.0 760,232.0 760,232.0 818,232.0 818,232.0 876,232.0" class="w" stroke="#0891b2"/>
+  <text x="136" y="299" class="l">input_b</text>
+  <polyline points="180,306.0 238,306.0 238,306.0 238,284.0 296,284.0 296,284.0 296,306.0 354,306.0 354,306.0 354,284.0 412,284.0 412,284.0 412,306.0 470,306.0 470,306.0 470,284.0 528,284.0 528,284.0 586,284.0 586,284.0 644,284.0 644,284.0 702,284.0 702,284.0 760,284.0 760,284.0 818,284.0 818,284.0 818,306.0 876,306.0" class="w" stroke="#0d9488"/>
+  <text x="136" y="351" class="l">output_q (reg)</text>
+  <rect x="148" y="336" width="32" height="22" class="x"/>
+  <text x="164" y="351" class="xt">X</text>
+  <polyline points="180,358.0 238,358.0 238,358.0 296,358.0 296,358.0 354,358.0 354,358.0 412,358.0 412,358.0 470,358.0 470,358.0 528,358.0 528,358.0 528,336.0 586,336.0 586,336.0 586,358.0 644,358.0 644,358.0 644,336.0 702,336.0 702,336.0 702,358.0 760,358.0 760,358.0 760,336.0 818,336.0 818,336.0 818,358.0 876,358.0" class="w" stroke="#7c3aed"/>
+  <rect x="529" y="336" width="56" height="22" fill="#7c3aed" fill-opacity="0.14"/>
+  <rect x="645" y="336" width="56" height="22" fill="#7c3aed" fill-opacity="0.14"/>
+  <rect x="761" y="336" width="56" height="22" fill="#7c3aed" fill-opacity="0.14"/>
+  <text x="20" y="404" class="s">Note: Behavioral model output; see outputs/simulation-log.txt for native HDL simulator availability.</text>
+</svg>

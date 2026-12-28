@@ -1,0 +1,13 @@
+cycle,reset,enable,input_a,input_b,prev_q,output_q,output_y,match,note
+0,1,0,0,0,X,0,0,PASS,Power-up reset clears X -> 0
+1,1,1,1,1,0,0,0,PASS,"Reset priority overrides enable=1, inputs=11"
+2,0,0,0,0,0,0,0,PASS,Reset released while disabled
+3,0,0,1,1,0,0,0,PASS,enable=0 keeps output_q=0
+4,0,1,1,0,0,0,0,PASS,input_b=0 keeps output_q=0
+5,0,1,0,1,0,0,0,PASS,input_a=0 keeps output_q=0
+6,0,1,1,1,0,1,1,PASS,All active asserts output_q=1
+7,1,1,1,1,1,0,0,PASS,Reset override clears output_q=0
+8,0,1,1,1,0,1,1,PASS,Re-assert output_q=1
+9,0,0,1,1,1,0,0,PASS,enable drop clears output_q=0 (no hold)
+10,0,1,1,1,0,1,1,PASS,Toggle high asserts output_q=1
+11,0,1,1,0,1,0,0,PASS,Toggle input_b=0 clears output_q=0

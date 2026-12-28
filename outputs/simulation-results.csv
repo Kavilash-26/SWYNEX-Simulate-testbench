@@ -1,0 +1,25 @@
+vector_id,group,reset,enable,input_a,input_b,expected,seq_output_q,comb_output_y,status,note
+INIT_RESET,init,1,0,0,0,0,0,0,PASS,Power-up synchronous reset clears X -> 0
+T01,practice_sweep,0,0,0,0,0,0,0,PASS,practice-data.csv
+T02,practice_sweep,0,0,0,1,0,0,0,PASS,practice-data.csv
+T03,practice_sweep,0,0,1,0,0,0,0,PASS,practice-data.csv
+T04,practice_sweep,0,0,1,1,0,0,0,PASS,practice-data.csv
+T05,practice_sweep,0,1,0,0,0,0,0,PASS,practice-data.csv
+T06,practice_sweep,0,1,0,1,0,0,0,PASS,practice-data.csv
+T07,practice_sweep,0,1,1,0,0,0,0,PASS,practice-data.csv
+T08,practice_sweep,0,1,1,1,1,1,1,PASS,practice-data.csv
+T09,practice_sweep,1,0,0,0,0,0,0,PASS,practice-data.csv
+T10,practice_sweep,1,0,0,1,0,0,0,PASS,practice-data.csv
+T11,practice_sweep,1,0,1,0,0,0,0,PASS,practice-data.csv
+T12,practice_sweep,1,0,1,1,0,0,0,PASS,practice-data.csv
+T13,practice_sweep,1,1,0,0,0,0,0,PASS,practice-data.csv
+T14,practice_sweep,1,1,0,1,0,0,0,PASS,practice-data.csv
+T15,practice_sweep,1,1,1,0,0,0,0,PASS,practice-data.csv
+T16,practice_sweep,1,1,1,1,0,0,0,PASS,practice-data.csv
+ARM_HIGH_1,reset_override,0,1,1,1,1,1,1,PASS,Drive output_q=1 before reset override
+RST_OVERRIDE,reset_override,1,1,1,1,0,0,0,PASS,Active-high reset clears asserted output_q
+ARM_HIGH_2,enable_clear,0,1,1,1,1,1,1,PASS,Drive output_q=1 before enable drop
+EN_CLEAR,enable_clear,0,0,1,1,0,0,0,PASS,enable=0 synchronously clears output_q (no hold)
+TOGGLE_A_LOW,toggle_stress,0,1,0,1,0,0,0,PASS,Toggle input_a=0 clears output_q
+TOGGLE_HIGH,toggle_stress,0,1,1,1,1,1,1,PASS,Toggle input_a=1 re-asserts output_q
+TOGGLE_B_LOW,toggle_stress,0,1,1,0,0,0,0,PASS,Toggle input_b=0 clears output_q

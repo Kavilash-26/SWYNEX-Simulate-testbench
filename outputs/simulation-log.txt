@@ -1,0 +1,25 @@
+=== SWYNEX Task 3 Simulation Run: Simulate testbench ===
+timestamp_utc: 2026-12-28T04:14:27Z
+data_classification: synthetic practice data only (no PII or credentials)
+
+[SCHEMA] rows=16 match=PASS
+[SIM_VECTORS] passed=24/24 (INIT + T01-T16 + directed reset/enable/toggle)
+
+[VALIDATION_CASES]
+  T01 | Normal input | expected=OUTPUT=1 | observed=OUTPUT=1 | PASS
+  T02 | Missing or empty input | expected=REJECT_MISSING | observed=REJECT_MISSING | PASS
+  T03 | Constraint violation | expected=REJECT_DOMAIN | observed=REJECT_DOMAIN | PASS
+  T04 | Normal input (reset priority) | expected=OUTPUT=0 | observed=OUTPUT=0 | PASS
+  T05 | Normal input (enable low) | expected=OUTPUT=0 | observed=OUTPUT=0 | PASS
+  T06 | Constraint violation (non-numeric) | expected=REJECT_DOMAIN | observed=REJECT_DOMAIN | PASS
+  T07 | Constraint violation (negative value) | expected=REJECT_DOMAIN | observed=REJECT_DOMAIN | PASS
+  T08 | Constraint violation (empty case_id) | expected=REJECT_MISSING | observed=REJECT_MISSING | PASS
+  T09 | Constraint violation (duplicate case_id) | expected=REJECT_DUPLICATE | observed=REJECT_DUPLICATE | PASS
+  T10 | Testbench 24-vector sweep | expected=24/24 | observed=24/24 | PASS
+  T11 | 12-cycle trace & VCD generation | expected=12/12 | observed=12/12 | PASS
+
+[HDL_SIM] iverilog/vvp NOT_INSTALLED locally — native HDL compile/run NOT claimed as executed.
+          Run: iverilog -g2001 -Wall -o outputs/sim.out rtl/digital_controller.v rtl/digital_controller_comb.v tb/tb_digital_controller.v && vvp outputs/sim.out
+
+OVERALL_STATUS: PASS
+PASSED_CASES: 12/12

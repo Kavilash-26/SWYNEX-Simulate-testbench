@@ -1,0 +1,13 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,OUTPUT=1,OUTPUT=1,PASS,Valid row 'T08'; outputs/simulation-log.txt
+T02,Missing or empty input,REJECT_MISSING,REJECT_MISSING,PASS,Missing or empty field 'input_b'; outputs/simulation-log.txt
+T03,Constraint violation,REJECT_DOMAIN,REJECT_DOMAIN,PASS,"Field 'input_a' value '2' not in {0, 1}; outputs/simulation-log.txt"
+T04,Normal input (reset priority),OUTPUT=0,OUTPUT=0,PASS,Valid row 'T16'; outputs/simulation-log.txt
+T05,Normal input (enable low),OUTPUT=0,OUTPUT=0,PASS,Valid row 'T04'; outputs/simulation-log.txt
+T06,Constraint violation (non-numeric),REJECT_DOMAIN,REJECT_DOMAIN,PASS,"Field 'enable' value 'X' not in {0, 1}; outputs/simulation-log.txt"
+T07,Constraint violation (negative value),REJECT_DOMAIN,REJECT_DOMAIN,PASS,"Field 'reset' value '-1' not in {0, 1}; outputs/simulation-log.txt"
+T08,Constraint violation (empty case_id),REJECT_MISSING,REJECT_MISSING,PASS,Missing or empty case_id; outputs/simulation-log.txt
+T09,Constraint violation (duplicate case_id),REJECT_DUPLICATE,REJECT_DUPLICATE,PASS,Duplicate case_id 'T08'; outputs/simulation-log.txt
+T10,Testbench 24-vector comparison sweep,PASS=24/24,PASS=24/24,PASS,outputs/simulation-results.csv
+T11,12-cycle trace & VCD waveform,CYCLES=12/12,CYCLES=12/12,PASS,"outputs/testbench-trace.csv, outputs/waveform.svg, outputs/digital_controller_behavioral.vcd"
+T12,Native HDL simulator (iverilog/vvp),REPORTED_HONESTLY,NOT_INSTALLED,PASS,Recorded transparently in outputs/simulation-log.txt

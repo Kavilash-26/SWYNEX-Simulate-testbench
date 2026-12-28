@@ -1,0 +1,147 @@
+$date
+  2026-12-28T04:14:27Z
+$end
+$version
+  SWYNEX Task 3 Python Behavioral Testbench Model (not iverilog)
+$end
+$timescale 1ns $end
+$scope module tb_digital_controller $end
+$var wire 1 ! clk $end
+$var wire 1 " reset $end
+$var wire 1 # enable $end
+$var wire 1 $ input_a $end
+$var wire 1 % input_b $end
+$var reg  1 & output_q $end
+$var wire 1 ' output_y $end
+$upscope $end
+$enddefinitions $end
+$dumpvars
+0!
+1"
+0#
+0$
+0%
+x&
+0'
+$end
+#0
+0!
+1"
+0#
+0$
+0%
+0'
+#5
+1!
+0&
+#10
+0!
+1"
+1#
+1$
+1%
+0'
+#15
+1!
+0&
+#20
+0!
+0"
+0#
+0$
+0%
+0'
+#25
+1!
+0&
+#30
+0!
+0"
+0#
+1$
+1%
+0'
+#35
+1!
+0&
+#40
+0!
+0"
+1#
+1$
+0%
+0'
+#45
+1!
+0&
+#50
+0!
+0"
+1#
+0$
+1%
+0'
+#55
+1!
+0&
+#60
+0!
+0"
+1#
+1$
+1%
+1'
+#65
+1!
+1&
+#70
+0!
+1"
+1#
+1$
+1%
+0'
+#75
+1!
+0&
+#80
+0!
+0"
+1#
+1$
+1%
+1'
+#85
+1!
+1&
+#90
+0!
+0"
+0#
+1$
+1%
+0'
+#95
+1!
+0&
+#100
+0!
+0"
+1#
+1$
+1%
+1'
+#105
+1!
+1&
+#110
+0!
+0"
+1#
+1$
+0%
+0'
+#115
+1!
+0&
+#120
