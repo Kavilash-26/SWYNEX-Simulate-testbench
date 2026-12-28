@@ -1,0 +1,10 @@
+test_id,test_case,case_id,reset,enable,input_a,input_b,expected_behavior,notes
+T01,Normal input,T08,0,1,1,1,OUTPUT=1,Synthetic check aligned with T08 in practice-data.csv (all inputs valid; output_q=1)
+T02,Missing or empty input,S01,0,1,1,,REJECT_MISSING,Synthetic edge case: input_b is blank; must not be silently replaced with 0
+T03,Constraint violation,S02,0,1,2,1,REJECT_DOMAIN,Synthetic edge case: input_a=2 violates binary {0,1} domain constraint
+T04,Normal input (reset priority),T16,1,1,1,1,OUTPUT=0,Active-high reset overrides enable=1 and inputs=11
+T05,Normal input (enable low),T04,0,0,1,1,OUTPUT=0,enable=0 synchronously clears output_q=0 (no hold)
+T06,Constraint violation (non-numeric),S03,0,X,1,1,REJECT_DOMAIN,Synthetic edge case: enable=X violates strict binary {0,1} domain
+T07,Constraint violation (negative value),S04,-1,1,1,1,REJECT_DOMAIN,Synthetic edge case: reset=-1 violates binary {0,1} domain
+T08,Constraint violation (empty case_id),,0,1,1,1,REJECT_MISSING,Synthetic edge case: blank case_id violates required identifier rule
+T09,Constraint violation (duplicate case_id),T08,0,0,0,0,REJECT_DUPLICATE,Synthetic edge case: duplicate case_id T08 in synthetic batch
