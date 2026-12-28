@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+outputs/sim.out
+outputs/digital_controller.vcd
+.DS_Store
+Thumbs.db
